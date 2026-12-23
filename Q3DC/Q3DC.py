@@ -102,7 +102,7 @@ class Q3DCWidget(ScriptedLoadableModuleWidget, slicer.util.VTKObservationMixin):
         self.ui.addLandmarkButton.connect('clicked()', self.onAddLandmarkButtonClicked)
         self.ui.addLandmarkButton.enabled = False
 
-        self.ui.landmarkComboBox.connect('currentIndexChanged(QString)', self.UpdateInterface)
+        self.ui.landmarkComboBox.connect('currentIndexChanged(int)', self.UpdateInterface)
         # self.ui.surfaceDeplacementCheckBox.connect('stateChanged(int)', self.onSurfaceDeplacementStateChanged)  # todo projection
 
         # --------------------- Anatomical Legend --------------------
